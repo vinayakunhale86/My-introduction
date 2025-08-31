@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vinayak Unhale — DevOps Engineer</title>
+  <meta name="description" content="Personal introduction page for Vinayak Unhale — DevOps engineer." />
+  <style>
+    :root{
+      --bg: #0b1220;
+      --card: #111a2b;
+      --muted: #8aa0c7;
+      --text: #e8eefc;
+      --prime: #6ea8fe;
+      --accent: #7ee787;
+      --warn: #f7c06a;
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+      --radius: 18px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      background: radial-gradient(1200px 600px at 10% -10%, #1b2a4a 0%, transparent 60%),
+                  radial-gradient(800px 400px at 120% 10%, #0e1b34 0%, transparent 60%),
+                  var(--bg);
+      color:var(--text);
+      line-height:1.6;
+      overflow-x:hidden;
+    }
+    a{color:var(--prime); text-decoration:none}
+    a:hover{opacity:.9; text-decoration:underline}
+    .container{max-width:1100px; margin:0 auto; padding:24px}
+
+    /* Header */
+    header{
+      position:sticky; top:0; z-index:50;
+      backdrop-filter:saturate(1.2) blur(10px);
+      background: linear-gradient(180deg, rgba(11,18,32,.85), rgba(11,18,32,.55));
+      border-bottom:1px solid rgba(255,255,255,.06);
+    }
+    .nav{display:flex; align-items:center; justify-content:space-between}
+    .brand{display:flex; gap:12px; align-items:center}
+    .logo{
+      width:40px; height:40px; border-radius:12px; background:linear-gradient(135deg, var(--prime), #9ad0ff);
+      display:grid; place-items:center; box-shadow:var(--shadow)
+    }
+    .logo span{font-weight:800; color:#0b1220}
+    .nav a.btn{padding:10px 14px; border-radius:12px; background: #1a2742; border:1px solid #2b3b62}
+
+    /* Hero */
+    .hero{display:grid; grid-template-columns:1.1fr .9fr; gap:28px; align-items:center; padding:40px 0}
+    .kicker{color:var(--muted); letter-spacing:.08em; text-transform:uppercase; font-size:12px}
+    h1{font-size:44px; line-height:1.1; margin:10px 0 14px}
+    .sub{color:#c7d6fb; font-size:18px}
+    .cta{display:flex; gap:12px; margin-top:18px}
+    .btn{display:inline-flex; align-items:center; gap:10px; padding:12px 16px; border-radius:14px; border:1px solid #2b3b62; background:#16233e; color:var(--text); cursor:pointer}
+    .btn.primary{background:linear-gradient(135deg, var(--prime), #4e8df7); color:#04122b; font-weight:700}
+    .btn .dot{width:8px; height:8px; border-radius:50%; background:var(--accent)}
+
+    .hero-art{position:relative; height:360px}
+    .blob{
+      position:absolute; inset:0; filter: drop-shadow(0 30px 40px rgba(0,0,0,.35));
+    }
+    .floating-card{
+      position:absolute; right:6%; top:10%; width:280px; padding:16px; border-radius:16px; background:rgba(17,26,43,.85); border:1px solid #2b3b62; box-shadow:var(--shadow)
+    }
+    .pill{display:inline-flex; gap:8px; align-items:center; padding:6px 10px; border:1px dashed #385182; border-radius:999px; font-size:12px; color:#bcd0ff}
+
+    /* Sections */
+    section{padding:36px 0}
+    .grid{display:grid; gap:18px}
+    .grid.cols-3{grid-template-columns:repeat(3, 1fr)}
+    .grid.cols-2{grid-template-columns:repeat(2, 1fr)}
+    @media (max-width: 900px){
+      .hero{grid-template-columns:1fr}
+      .hero-art{height:300px}
+      .grid.cols-3{grid-template-columns:1fr}
+      .grid.cols-2{grid-template-columns:1fr}
+    }
+
+    .card{background:var(--card); border:1px solid #203255; border-radius:var(--radius); padding:18px; box-shadow:var(--shadow)}
+    .card h3{margin:0 0 10px}
+
+    .avatar{width:64px; height:64px; border-radius:16px; display:grid; place-items:center; background:linear-gradient(135deg,#7ee787,#2ea043); color:#05210d; font-weight:900}
+
+    /* Skill bars */
+    .skill{display:grid; gap:8px}
+    .bar{height:10px; border-radius:999px; background:#0e1a31; overflow:hidden; border:1px solid #2b3b62}
+    .bar > span{display:block; height:100%; background:linear-gradient(90deg, var(--prime), #9ad0ff)}
+
+    /* Timeline */
+    .timeline{position:relative; padding-left:24px}
+    .timeline:before{content:""; position:absolute; left:8px; top:0; bottom:0; width:2px; background:linear-gradient(var(--prime), transparent)}
+    .t-item{position:relative; margin:0 0 18px; padding-left:14px}
+    .t-item:before{content:""; position:absolute; left:-20px; top:4px; width:12px; height:12px; border-radius:50%; background:var(--warn); box-shadow:0 0 0 4px rgba(247,192,106,.16)}
+    .t-meta{color:var(--muted); font-size:12px}
+
+    /* Footer */
+    footer{padding:30px 0 60px; color:var(--muted); text-align:center}
+    .socials{display:flex; gap:10px; justify-content:center}
+    .chip{padding:8px 12px; background:#122344; border:1px solid #2b3b62; border-radius:12px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"><span>VU</span></div>
+        <div>
+          <strong>Vinayak Unhale</strong><br/>
+          <small style="color:var(--muted)">DevOps Engineer · Aviation IT</small>
+        </div>
+      </div>
+      <nav>
+        <a class="btn" href="#about">About</a>
+        <a class="btn" href="#skills">Skills</a>
+        <a class="btn" href="#projects">Projects</a>
+        <a class="btn" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div>
+        <div class="kicker">Hello! I'm</div>
+        <h1>Vinayak Unhale</h1>
+        <p class="sub">DevOps engineer with 15+ years in IT operations and 4 years in aviation domain. I design reliable CI/CD pipelines, automate infra with IaC, and keep systems secure & observable.</p>
+        <div class="cta">
+          <a class="btn primary" href="#contact">
+            <span class="dot"></span>
+            Hire Me
+          </a>
+          <a class="btn" href="#projects">See Projects</a>
+        </div>
+        <div style="margin-top:14px; display:flex; gap:10px; flex-wrap:wrap">
+          <span class="pill">Docker • Kubernetes • Helm</span>
+          <span class="pill">Jenkins • GitHub Actions</span>
+          <span class="pill">Terraform • Ansible</span>
+          <span class="pill">Linux • Bash • Python</span>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <!-- Animated SVG blob background -->
+        <svg class="blob" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#6ea8fe"/>
+              <stop offset="100%" stop-color="#9ad0ff"/>
+            </linearGradient>
+            <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+              <feGaussianBlur stdDeviation="12" result="b"/>
+              <feMerge>
+                <feMergeNode in="b"/>
+                <feMergeNode in="SourceGraphic"/>
+              </feMerge>
+            </filter>
+          </defs>
+          <path id="blobPath" fill="url(#g1)" filter="url(#glow)"></path>
+          <script>
+            const path = document.getElementById('blobPath');
+            const shapes = [
+              'M416.5,325Q383,450,248.5,456Q114,462,96.5,331Q79,200,201,132.5Q323,65,410,182.5Q497,300,416.5,325Z',
+              'M458,320Q384,440,248.5,456Q113,472,82.5,336Q52,200,179.5,119Q307,38,420.5,144Q534,250,458,320Z',
+              'M430,330Q384,480,245,470Q106,460,98,327.5Q90,195,210,119.5Q330,44,424,147Q518,250,430,330Z'
+            ];
+            let i=0; function morph(){ i=(i+1)%shapes.length; path.setAttribute('d', shapes[i]); }
+            path.setAttribute('d', shapes[0]); setInterval(morph, 2500);
+          </script>
+        </svg>
+        <!-- Floating profile card -->
+        <div class="floating-card">
+          <div style="display:flex; gap:12px; align-items:center; margin-bottom:10px">
+            <div class="avatar">VU</div>
+            <div>
+              <strong>Site Reliability Mindset</strong>
+              <div class="t-meta">Uptime • Monitoring • Incident Response</div>
+            </div>
+          </div>
+          <div class="grid" style="grid-template-columns:1fr 1fr; gap:10px">
+            <div class="card" style="padding:10px">
+              <div class="t-meta">Pipelines/day</div>
+              <div style="font-weight:800; font-size:20px">20+</div>
+            </div>
+            <div class="card" style="padding:10px">
+              <div class="t-meta">Deploy success</div>
+              <div style="font-weight:800; font-size:20px">99.9%</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="grid cols-2">
+        <div class="card">
+          <h3>About Me</h3>
+          <p>I work at the intersection of operations and development to ship features faster and safer. I enjoy turning manual runbooks into code, hardening security, and creating dashboards that tell the truth.</p>
+          <p>Currently exploring platform engineering and GitOps patterns to scale delivery across teams.</p>
+          <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:8px">
+            <span class="chip">Airport IT</span>
+            <span class="chip">Aviation Domain</span>
+            <span class="chip">On‑call Veteran</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Quick Facts</h3>
+          <ul>
+            <li>Based in India (IST)</li>
+            <li>Comfortable with Linux, networking, and cloud</li>
+            <li>Focus: reliability, automation, and cost efficiency</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <h2>Skills & Tools</h2>
+      <div class="grid cols-3">
+        <div class="card skill">
+          <h3>CI/CD</h3>
+          <div class="t-meta">Jenkins • GitHub Actions • ArgoCD</div>
+          <div class="bar" aria-label="CI/CD proficiency"><span style="width:90%"></span></div>
+        </div>
+        <div class="card skill">
+          <h3>Containers</h3>
+          <div class="t-meta">Docker • Kubernetes • Helm</div>
+          <div class="bar"><span style="width:85%"></span></div>
+        </div>
+        <div class="card skill">
+          <h3>IaC & Config</h3>
+          <div class="t-meta">Terraform • Ansible</div>
+          <div class="bar"><span style="width:80%"></span></div>
+        </div>
+        <div class="card skill">
+          <h3>Observability</h3>
+          <div class="t-meta">Prometheus • Grafana • ELK</div>
+          <div class="bar"><span style="width:82%"></span></div>
+        </div>
+        <div class="card skill">
+          <h3>Cloud & OS</h3>
+          <div class="t-meta">Linux • AWS • Azure (basics)</div>
+          <div class="bar"><span style="width:75%"></span></div>
+        </div>
+        <div class="card skill">
+          <h3>Languages</h3>
+          <div class="t-meta">Bash • Python • YAML</div>
+          <div class="bar"><span style="width:70%"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <h2>Highlighted Projects</h2>
+      <div class="grid cols-3">
+        <article class="card">
+          <h3>Airport Ops CI/CD</h3>
+          <p>Implemented blue‑green deployment strategy for a passenger control app, cutting downtime to near‑zero during releases.</p>
+          <div class="t-meta">Jenkins • Nginx • Ansible</div>
+        </article>
+        <article class="card">
+          <h3>Observability Stack</h3>
+          <p>Built unified dashboards with alerting tied to SLOs, reducing MTTR by 35% for critical services.</p>
+          <div class="t-meta">Prometheus • Grafana • Alertmanager</div>
+        </article>
+        <article class="card">
+          <h3>Infra as Code</h3>
+          <p>Codified environments with Terraform and GitOps workflows enabling consistent, reviewable changes.</p>
+          <div class="t-meta">Terraform • ArgoCD • GitHub</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE TIMELINE -->
+    <section>
+      <h2>Experience</h2>
+      <div class="card timeline">
+        <div class="t-item">
+          <strong>DevOps Engineer</strong> — Aviation IT
+          <div class="t-meta">2021 — Present</div>
+          <div>Designing CI/CD pipelines, Kubernetes deployments, and security controls for mission‑critical apps.</div>
+        </div>
+        <div class="t-item">
+          <strong>IT Operations Lead</strong>
+          <div class="t-meta">2010 — 2021</div>
+          <div>Managed datacenter, networks, and on‑call rotations with a focus on reliability and incident response.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="grid cols-2">
+        <div class="card">
+          <h3>Get in touch</h3>
+          <p>Email: <a href="mailto:Unhale10vinayak@gmail.com">Unhale10vinayak@gmail.com</a></p>
+          <p>LinkedIn: <a href="https://linkedin.com/in/vinayak-unhale-98860019" target="_blank" rel="noreferrer noopener">vinayak‑unhale</a></p>
+          <p>GitHub: <a href="https://github.com/vinayakunhale86" target="_blank" rel="noreferrer noopener">vinayakunhale86</a></p>
+        </div>
+        <form class="card" onsubmit="event.preventDefault(); alert('Thanks! I will get back to you shortly.'); this.reset();">
+          <h3>Quick message</h3>
+          <label>Name<br><input required style="width:100%; padding:10px; border-radius:10px; border:1px solid #2b3b62; background:#0e1a31; color:var(--text)"></label>
+          <br>
+          <label>Email<br><input type="email" required style="width:100%; padding:10px; border-radius:10px; border:1px solid #2b3b62; background:#0e1a31; color:var(--text)"></label>
+          <br>
+          <label>Message<br><textarea required rows="4" style="width:100%; padding:10px; border-radius:10px; border:1px solid #2b3b62; background:#0e1a31; color:var(--text)"></textarea></label>
+          <br>
+          <button class="btn primary" type="submit">Send</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="socials">
+        <span class="chip">© <span id="year"></span> Vinayak Unhale</span>
+        <a class="chip" href="#home">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
